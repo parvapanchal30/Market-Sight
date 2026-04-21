@@ -1,0 +1,174 @@
+/* NewsPanel styles */
+.news-panel {
+  background: #181818;
+  color: #eee;
+  font-size: 0.98rem;
+  border-left: 1px solid #222;
+  padding-left: 10px;
+  height: 400px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.news-header {
+  position: sticky;
+  top: 0;
+  background: #181818;
+  z-index: 2;
+  padding-bottom: 6px;
+}
+
+.news-header h2 {
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+  font-weight: 500;
+}
+
+/* FIXED: missing closing bracket */
+
+
+/* News item styling */
+.news-item {
+  cursor: pointer;
+  padding: 8px 10px;
+  border-bottom: 1px solid #232323;
+  font-size: 1rem;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-item.news-positive {
+  background: #0f2f1f;
+}
+
+.news-item.news-negative {
+  background: #3a1a1a;
+}
+
+.news-item.news-neutral {
+  background: #1a1a1a;
+}
+
+.news-item:hover,
+.news-item:focus {
+  background-color: inherit !important;
+}
+
+.news-item:hover .headline {
+  text-decoration: underline;
+}
+
+.headline {
+  font-weight: 500;
+  margin-bottom: 2px;
+  color: #fff;
+}
+
+.meta {
+  font-size: 0.85em;
+  color: #bbb;
+  margin-top: 1px;
+}
+
+.news-empty {
+  padding: 8px 10px;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+/* Layout */
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #111 !important;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  padding: 20px;
+}
+
+/* Stock grid */
+.stock-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+/* Stock card */
+.stock-card {
+  border: 1px solid #222;
+  border-radius: 10px;
+  padding: 14px;
+  background: #181818;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #0002;
+  transition: transform 0.15s ease;
+}
+
+.stock-card:hover {
+  transform: scale(1.02);
+}
+
+/* 🔥 MAIN FIX: layout row */
+.stock-card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Left side (text stack) */
+.stock-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Typography */
+.stock-symbol {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.stock-price {
+  margin: 0;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.stock-change {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.stock-change.positive {
+  color: #1ecb7a;
+}
+
+.stock-change.negative {
+  color: #e74c3c;
+}
+
+/* Logo (right side) */
+.stock-card-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #fff;
+  padding: 4px;
+}
+.insight-panel {
+  background: #121212;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 12px;
+  color: #eee;
+  font-size: 0.95rem;
+}

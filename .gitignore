@@ -1,0 +1,11 @@
+venv/
+.vscode/
+
+stock-terminal-backend/.env
+stock-terminal-frontend/.env
+stock-terminal-frontend/.env.local
+stock-terminal-frontend/node_modules/
+stock-terminal-frontend/dist/
+
+__pycache__/
+*.pyc
