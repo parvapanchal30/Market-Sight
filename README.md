@@ -7,7 +7,7 @@ Market Sight is a full-stack stock market dashboard for NIFTY-focused tracking. 
 - NIFTY 50 dashboard with quick stock cards
 - Technical indicators including RSI, MACD, SMA, EMA, and Bollinger Bands
 - Bullish, bearish, and neutral signal generation
-- News feed with sentiment scoring
+- News feed with sentiment highlighted (green for positive, red for negative, grey for neutral)
 - AI-generated market insight for a selected stock
 
 ## Tech Stack
